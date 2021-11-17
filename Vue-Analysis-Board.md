@@ -1,0 +1,15 @@
+## Motivation - Shortcomings of lichess analysis
+
+Lighess offers plenty of tools to analyze your games. There is analysis board, that has both lichess book explorer and engine analysis. In addition you can have your games analyzed and annotated by fishnet without having to use your own computer resorces. What more can an analysis tool offer?
+
+Well, even lichess analysis has limitations. Storing evaluations in analysis board is limited to near root moves to spare storage. Multipv is limited to a maximum of 5. The number of games you can analyzed per day is limited. The analysis is at some reasonable but shallow depth, and sidelines or alternatives are not analyzed move by move. Also in the explorer book you cannot have your subjective annotations for moves, to indiciate which move you prefer in a position, and which you deem bad or losing.
+
+## What added value can Vue Analysis Board offer?
+
+Vue Analysis Board offers remedy to these concerns. You can analyze arbitrary positions up to multipv 10. This analysis will be stored irrespective of depth. You can annotate moves on a scale of 0 to 10. It also offers easy sharing of board screenshots. You can upload a screenshot directly to GitHub or download it to your computer. Analysis arrows will be part of the screenshot. You get a markdown link with the moves leading to the positon, so that you can easily import it in a lichess blog post ( forum posts curently not allow GitHub shares ). Switching between your games is also made easier. You last 100 games are loaded and shown in a separate tab. Games are color coded according to result, so that lost games in red border jump out, signalling analysis is necessary. Games are against lower rated players are more pale so that you can concentrate on your high profile games. The board remembers your last analyzed game, so when you open it again, you can start from where finished analyzing your games. In the analysis tab, there is a direct control ( blue << and >> ) that load your previous or next game. This is already several clicks less than having to switch between lichess pages to get your next game to analyze.
+
+# Markdown editor
+
+Lichess blog feature is really nice. However the editor has problems. If you are after markdown, then every time you open the editor it switches back to wyswyg ( what you see what you get ). Even worse if you accidentally enter markdown or link in wyswyg mode, it is escaped.
+
+The app comes with a markdown editor that allows you to write blog posts. You can save your drafts under dedicated names. It is organized in text blocks that you can drag and drop so that structuring of your text is easy. You have an approximate Html preview ( by approximate I mean that only the basic markdown is implemented, emphasis, link and image, but not nested emphasis, table or more complicated features like that ). Every document can have a title and an abstract to reflect lichess blog post structure ( you can even have notes, that won't be rendered to your document ).
